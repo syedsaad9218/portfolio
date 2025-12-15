@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Syed Saad Ahmed | Portfolio</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Theme -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#22c55e",
+            dark: "#0f172a"
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bg-dark text-gray-200">
+
+<!-- NAVBAR -->
+<nav class="fixed w-full bg-dark/90 backdrop-blur border-b border-gray-800 z-50">
+  <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+    <h1 class="text-xl font-bold text-primary">Saad.dev</h1>
+
+    <!-- Desktop Menu -->
+    <div class="hidden md:flex space-x-6">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <!-- Mobile Menu Button -->
+    <button id="menu-btn" class="md:hidden text-2xl">☰</button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden md:hidden bg-dark px-6 pb-4">
+    <a href="#about" class="block py-2">About</a>
+    <a href="#skills" class="block py-2">Skills</a>
+    <a href="#projects" class="block py-2">Projects</a>
+    <a href="#contact" class="block py-2">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="text-white min-h-screen flex items-center justify-center text-center px-4">
+  <div data-aos="fade-up">
+    <h1 class="text-3xl sm:text-4xl md:text-6xl font-bold">
+      Hi, I'm <span class="text-primary">Syed Saad Ahmed</span>
+    </h1>
+
+    <p class="mt-4 text-base sm:text-lg md:text-xl text-gray-400">
+      Data Science • Machine Learning • Frontend Developer
+    </p>
+
+    <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="https://github.com/syedsaad9218" target="_blank" class="btn-primary">GitHub</a>
+      <a href="https://www.linkedin.com/in/syed-saad-ahmed-a01a21273/" target="_blank" class="btn-outline">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="max-w-6xl mx-auto px-4 py-16" data-aos="fade-right">
+  <h2 class="section-title">About Me</h2>
+  <p class="text-gray-400 leading-relaxed text-sm sm:text-base">
+    Computer Science Engineering student specializing in Data Science and Machine Learning.
+    Passionate about data-driven systems, AI projects, and modern web applications.
+  </p>
+</section>
+
+<section class="max-w-6xl mx-auto px-4 py-10">
+  <h2 class="section-title">What I Do</h2>
+  <ul class="text-gray-400 list-disc ml-6 space-y-2 text-sm sm:text-base">
+    <li>Build data-driven Machine Learning projects using Python</li>
+    <li>Analyze real-world datasets and extract insights</li>
+    <li>Develop responsive frontend applications using React</li>
+    <li>Work with SQL databases and backend logic</li>
+  </ul>
+</section>
+
+
+<!-- SKILLS -->
+<section id="skills" class="bg-slate-900 py-16">
+  <div class="max-w-6xl mx-auto px-4" data-aos="fade-up">
+    <h2 class="section-title">Skills</h2>
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+      <span class="skill">Python</span>
+      <span class="skill">Machine Learning</span>
+      <span class="skill">Data Science</span>
+      <span class="skill">ReactJS</span>
+      <span class="skill">JavaScript</span>
+      <span class="skill">HTML & CSS</span>
+      <span class="skill">MySQL</span>
+      <span class="skill">C / C++ / Java</span>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="max-w-6xl mx-auto px-4 py-16">
+  <h2 class="section-title text-center" data-aos="fade-up">Projects</h2>
+
+  <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6 mt-10">
+    <div class="project-card" data-aos="zoom-in">
+      <h3>Student Habit Analyzer</h3>
+      <p>Python-based behavior analysis tool.</p>
+      <a href="https://github.com/syedsaad9218/Studen-Habit-Analyzer" target="_blank">View GitHub →</a>
+    </div>
+
+    <div class="project-card" data-aos="zoom-in">
+      <h3>Zomato Data Analysis</h3>
+      <p>Real-world dataset analysis using Pandas.</p>
+      <a href="https://github.com/syedsaad9218/Zomato-Data-Analysis-Using-Python" target="_blank">View GitHub →</a>
+    </div>
+
+    <div class="project-card" data-aos="zoom-in">
+      <h3>AI Resume Analyzer</h3>
+      <p>ML-based job role matching system.</p>
+      <a href="https://github.com/syedsaad9218/AI-Powered-Resume-Analyzer-Job-Role-Matcher" target="_blank">View GitHub →</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="bg-slate-900 py-16 text-center">
+  <h2 class="section-title">Contact</h2>
+  <p class="text-gray-400 text-sm sm:text-base">syedsaadsaad07@gmail.com</p>
+  <p class="text-gray-500">Hyderabad, Telangana</p>
+</section>
+
+<footer class="text-center py-4 text-gray-500 border-t border-gray-800">
+  © 2025 Syed Saad Ahmed
+</footer>
+
+<script src="script.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</body>
+</html>
